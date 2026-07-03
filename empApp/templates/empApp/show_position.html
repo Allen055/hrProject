@@ -1,0 +1,19 @@
+<h2>Position Details</h2>
+
+<p>
+    <strong>Position Name:</strong>
+    {{ position.position_name }}
+</p>
+
+<p>
+    <strong>Description:</strong>
+    {{ position.position_desc }}
+</p>
+
+<a href="{% url 'list_position' %}" class="btn btn-secondary">
+    Back to Positions
+</a>
+
+<a href="{% url 'home' %}" class="btn btn-primary">
+    Home
+</a>

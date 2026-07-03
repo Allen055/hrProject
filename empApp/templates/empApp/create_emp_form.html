@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Employee Form</h1>
+<form action="" method="POST" enctype="multipart/form-data">
+
+    {% csrf_token %}
+    {{form.as_p}}
+    
+<input type="submit" value="Save">
+</form>
+<a href="{% url 'home' %}" class="btn text-warning btn-outline- warning">Go To HomePage</a>
+
+{% endblock %}

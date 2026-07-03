@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Location Details</h2>
+
+<div class="card">
+    <div class="card-body">
+
+        <h4>{{ location.location_name }}</h4>
+
+        <p>
+            <strong>Description:</strong><br>
+            {{ location.location_desc }}
+        </p>
+
+    </div>
+</div>
+
+<div class="mt-3">
+    <a href="{% url 'list_location' %}" class="btn btn-secondary">
+        Back to Locations
+    </a>
+
+    <a href="{% url 'home' %}" class="btn btn-primary">
+        Home
+    </a>
+</div>
+
+{% endblock %}

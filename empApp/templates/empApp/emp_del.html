@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Delete Employee</h2>
+
+<form action="{% url 'emp_delete' id=emp.id %}" method="POST">
+    {% csrf_token %}
+    <p>Are you sure that you want to delete the employee "{{emp.emp_name | title}}"?  </p>
+    <div>
+        <button type="submit">Yes, Delete</button>
+            <a href="{% url 'home'}">Cancel</a>
+    </div>
+</form>
+
+{% endblock content %}

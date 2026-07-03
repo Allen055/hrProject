@@ -1,0 +1,29 @@
+  {% extends 'base.html' %}
+
+    {% block content %}
+    <p><a class="btn btn-primary text dark" href="{% url 'dept_create' %}">Create Department</a></p>
+    <table class="table table-responsive table-striped table-hover" style="width: 100%;">
+        <tr class="table-dark text-center">
+            <th>ID</th>
+            <th> Department name</th>
+            <th>Date created</th>
+            <th>Department description</th>
+            <th>Actions</th>
+        </tr>
+         {% for dept in departments %}
+        <tr>
+        <td>{{dept.id}}</td>
+        <td>{{dept.dept_name}}</td>
+        <td>{{dept.date_created}}</td>
+        <td>{{dept.dept_desc}}</td>
+         <td>
+        <a href="{% url 'dept_show' dept.id %}" class="btn btn-outline-secondary">Details</a>
+         <a href="{% url 'dept_edit' dept.id %}" class="btn btn-outline-warning">Edit</a>
+         <a href="{% url 'dept_delete' dept.id %}" class="btn btn-outline-danger">Delete</a>
+        </td>
+        </tr>
+        {% endfor %}
+
+    </table>
+    <a href="{% url 'home' %}" class="btn text-warning btn-outline-warning">Go To HomePage</a>
+    {% endblock %}

@@ -1,0 +1,12 @@
+{% extends 'base.html'%}
+
+{% block content %}
+<h1>Departments</h1>
+<h6>
+      <p> <span>ID :::: {{dept.id}}</span></p>
+      <p> <span>dept_name :::: {{dept.dept_name}}</span></p>
+      <p> <span>dept_created :::: {{dept.date_created}}</span></p>
+      <p> <span>dept_desc:::: {{dept.dept_desc}}</span></p>  
+</h6> 
+<a href="{% url 'list_dept' %}" class="btn text-warning btn-outline-warning">Go Back</a>   
+{% endblock %}

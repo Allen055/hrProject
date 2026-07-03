@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>{% if location %}Edit Location{% else %}Create Location{% endif %}</h2>
+
+<form action="" method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="submit" value="Save" class="btn btn-primary">
+    <a href="{% url 'list_location' %}" class="btn btn-secondary">Go Back</a>
+</form>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block  content %}
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="submit" value="Update Department" class="btn btn-primary">
+</form>
+<a href="{% url 'list_dept' %}" class="btn btn-outline-warning text-warning">Go Back</a>
+{% endblock content %}
