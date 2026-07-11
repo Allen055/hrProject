@@ -1,25 +1,238 @@
-.top-bar {
-    display: flex;
-    align-items: center;
-    padding: 10px 20px;
-    background: #f5f5f5;
-    border-bottom: 1px solid #ddd;
+/* =========================
+   GENERAL
+========================= */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(
+        135deg,
+        #d4fc79 0%,
+        #96e6a1 40%,
+        #7fd8ff 100%
+    );
+
+    min-height:100vh;
 }
 
-/* LEFT side stays empty but takes space */
-.left-actions {
-    flex: 1;
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    background:#1f2937 !important;
+    box-shadow:0 3px 12px rgba(0,0,0,.25);
 }
 
-/* RIGHT side pushed fully right */
-.right-actions {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    justify-content: flex-end;
+.navbar-brand{
+    color:#fff !important;
+    font-size:30px;
+    font-weight:bold;
 }
 
-.welcome {
-    margin-right: 10px;
-    font-weight: bold;
+.nav-link{
+    color:white !important;
+    font-size:17px;
+    margin-right:12px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#00e5ff !important;
+}
+
+/* =========================
+   PAGE CONTAINER
+========================= */
+
+.container-fluid{
+    padding:35px;
+}
+
+/* =========================
+   PAGE TITLE
+========================= */
+
+h1,h2,h3{
+    color:#102a43;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.table thead{
+    background:#1f2937;
+    color:white;
+}
+
+.table th{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+.table tbody tr:hover{
+    background:#eef8ff;
+}
+
+/* =========================
+   IMAGES
+========================= */
+
+.img-thumbnail{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn{
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+/* =========================
+   FORMS
+========================= */
+
+form{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+input,
+select,
+textarea{
+    margin-bottom:15px !important;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+/* =========================
+   DETAILS PAGES
+========================= */
+
+.detail-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    margin-top:50px;
+    padding:20px;
+    text-align:center;
+    background:#1f2937;
+    color:white;
+}
+
+/* =========================
+   RESPONSIVE TABLE
+========================= */
+
+.table-responsive{
+    width:100%;
+    overflow-x:auto;
+}
+/* ------------------------------------------------------------------------------------------ */
+ /* Sign up & Login Page */
+.auth-container{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.auth-card{
+
+    width:430px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+}
+
+.auth-card h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#0d6efd;
+
+    font-weight:bold;
+
+}
+
+.form-control{
+
+    height:48px;
+
+    border-radius:10px;
+
+}
+
+.btn{
+
+    border-radius:10px;
+
+    height:45px;
+
+    font-weight:bold;
+
+}
+
+.errorlist{
+
+    list-style:none;
+
+    padding:0;
+
+    color:red;
+
+    font-size:14px;
+
 }
